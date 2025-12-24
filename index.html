@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Website </title>
+    
+
+    <link rel="stylesheet" href="style1.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link rel="stylesheet" href="resp.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="nav-bar">
+        <i class="material-icons wind-icon">air</i>
+
+        <button class="icon-btn icon" style="opacity: 1;">
+          <span class="material-symbols-outlined"> partly_cloudy_day </span
+          ><br />
+          <span class="icon-txt">Weather</span>
+        </button>
+        <button class="icon-btn icon">
+          <span class="material-symbols-outlined"> lists </span><br />
+          <span class="icon-txt">Cities</span>
+        </button>
+        <button class="icon-btn icon"
+         onclick="window.location.href='cities.html'">
+          <span class="material-symbols-outlined"> map </span><br />
+          <span class="icon-txt">Map</span>
+        </button>
+        
+      </div>
+
+      <div class="main-content">
+        <div class="search-bar">
+          <input
+            type="text"
+            placeholder="Search for cities"
+            class="search-input regular-txt"
+            autocomplete="off"
+          />
+          <ul id="suggestions"></ul>
+        </div>
+        <div class="city">
+          <div class="city-name-temp">
+            <div class="city-name">
+              <h1 class="city-heading">Lucknow</h1>
+              <p class="heading Humidity">Humidity: 0%</p>
+            </div>
+            <h1 class="temp">31 °C</h1>
+          </div>
+
+          <div class="div-img">
+            <h1 class="weather-summary-image">🌤️</h1>
+          </div>
+        </div>
+        <div class="wather-look">
+          <p class="heading">TODAYS FORECAST</p>
+
+          <div class="forecast-div">
+            <div class="forecast-item line">
+              <h5 class="time-forecast heading">6:00 AM</h5>
+              <h1 class="forecast-icon">🌤️</h1>
+              <h5 class="forecast-item-temp">25 °C</h5>
+            </div>
+            <div class="forecast-item line">
+              <h5 class="time-forecast heading">9:00 AM</h5>
+              <h1 class="forecast-icon">🌤️</h1>
+              <h5 class="forecast-item-temp">28 °C</h5>
+            </div>
+            <div class="forecast-item line">
+              <h5 class="time-forecast heading">12:00 PM</h5>
+              <h1 class="forecast-icon">🌧️</h1>
+              <h5 class="forecast-item-temp">33 °C</h5>
+            </div>
+            <div class="forecast-item line">
+              <h5 class="time-forecast heading">3:00 PM</h5>
+              <h1 class="forecast-icon">🌤️</h1>
+              <h5 class="forecast-item-temp">34 °C</h5>
+            </div>
+            <div class="forecast-item line">
+              <h5 class="time-forecast heading">6:00 PM</h5>
+              <h1 class="forecast-icon">🌙</h1>
+              <h5 class="forecast-item-temp">32 °C</h5>
+            </div>
+            <div class="forecast-item line">
+              <h5 class="time-forecast heading">9:00 PM</h5>
+              <h1 class="forecast-icon">🌙</h1>
+              <h5 class="forecast-item-temp">20 °C</h5>
+            </div>
+          </div>
+        </div>
+        <div class="air-condition wather-look">
+          <div class="top">
+            <h1 class="heading">AIR CONDITIONS</h1>
+            <button>See more</button>
+          </div>
+
+          <div class="air-group">
+            <div class="air-card">
+              <div class="one-card">
+                <span class="material-symbols-outlined">
+                  device_thermostat
+                </span>
+                <div class="info-txt">
+                  <span class="heading">Real Feel</span><br />
+                  <h1 class="real-feel regular-txt">18 °C</h1>
+                </div>
+              </div>
+              <div class="one-card">
+                <span class="material-symbols-outlined"> humidity_high </span>
+                <div class="info-txt">
+                  <span class="heading">Chance of rain</span><br />
+                  <h1 class="chance-rain regular-txt">0%</h1>
+                </div>
+              </div>
+            </div>
+            <div class="air-card">
+              <div class="one-card">
+                <span class="material-symbols-outlined"> air </span>
+                <div class="info-txt">
+                  <span class="heading">Wind</span><br />
+                  <h1 class="wind-txt regular-txt">0.2 m/s</h1>
+                </div>
+              </div>
+              <div class="one-card">
+                <span class="material-symbols-outlined"> brightness_7 </span>
+                <div class="info-txt">
+                  <span class="heading">UV Index</span><br />
+                  <h1 class="uv-index regular-txt">3.5</h1>
+                </div>
+              </div>
+            </div>
+            <div class="air-card">
+              <div class="one-card">
+                <span class="material-symbols-outlined"> directions </span>
+                <div class="info-txt">
+                  <span class="heading">Air direction</span><br />
+                  <h1 class="air-direction regular-txt">25° deg</h1>
+                </div>
+              </div>
+              <div class="one-card">
+                <span class="material-symbols-outlined"> readiness_score </span>
+                <div class="info-txt">
+                  <span class="heading">Pressure</span><br />
+                  <h1 class="air-pressure regular-txt">0 mBar</h1>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="third">
+        
+
+        <div class="forecast">
+          <h1 class="heading">5-DAY FORECAST</h1>
+          <div class="day-container down-line">
+            <h5 class="day-forecast heading">Today</h5>
+            <div class="img-day">
+              <h1 class="day-icon">🌤️</h1>
+              <h5 class="forecast-desc heading">Sunny</h5>
+            </div>
+            <div class="temp-between">
+              <p class="dark">36</p>
+              <p class="light">/22</p>
+            </div>
+          </div>
+          <div class="day-container down-line">
+            <h5 class="day-forecast heading">Today</h5>
+            <div class="img-day">
+              <h1 class="day-icon">🌤️</h1>
+              <h5 class="forecast-desc heading">Sunny</h5>
+            </div>
+            <div class="temp-between">
+              <p class="dark">36</p>
+              <p class="light">/22</p>
+            </div>
+          </div>
+          <div class="day-container down-line">
+            <h5 class="day-forecast heading">Today</h5>
+            <div class="img-day">
+              <h1 class="day-icon">🌤️</h1>
+              <h5 class="forecast-desc heading">Sunny</h5>
+            </div>
+            <div class="temp-between">
+              <p class="dark">36</p>
+              <p class="light">/22</p>
+            </div>
+          </div>
+          <div class="day-container down-line">
+            <h5 class="day-forecast heading">Today</h5>
+            <div class="img-day">
+              <h1 class="day-icon">🌤️</h1>
+              <h5 class="forecast-desc heading">Sunny</h5>
+            </div>
+            <div class="temp-between">
+              <p class="dark">36</p>
+              <p class="light">/22</p>
+            </div>
+          </div>
+          <div class="day-container down-line">
+            <h5 class="day-forecast heading">Today</h5>
+            <div class="img-day">
+              <h1 class="day-icon">🌤️</h1>
+              <h5 class="forecast-desc heading">Sunny</h5>
+            </div>
+            <div class="temp-between">
+              <p class="dark">36</p>
+              <p class="light">/22</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer id="footer">
+      <h2>Contact us</h2>
+      <div class="contact-logo">
+        <a
+          href="https://www.linkedin.com/in/sameer-alam-95b69331a/"
+          target="_blank"
+        >
+          <i
+            style="color: rgb(16, 119, 174)"
+            class="fa-brands fa-linkedin-in"
+          ></i>
+        </a>
+        <a href="https://github.com/sam27220" target="_blank">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a
+          href="https://wa.me/918604825446?text=Amazing%20website%20!"
+          target="_blank"
+        >
+          <i style="color: rgb(4, 232, 95)" class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/me_sameer_009/" target="_blank">
+          <i style="color: red" class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+      <p>&copy; 2025 Sameer Alam | All Rights Reserved</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
